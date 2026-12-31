@@ -14451,10 +14451,9 @@ MonoBehaviour:
   interactPrompt: {fileID: 940667418}
   dialogueBox: {fileID: 1255499382}
   dialogueText: {fileID: 803846887}
-  dialogueLines:
-  - "Xin ch\xE0o, ng\u01B0\u1EDDi l\u1EEF h\xE0nh!"
-  - "H\xF4m nay tr\u1EDDi \u0111\u1EB9p nh\u1EC9?"
-  - "Ch\xFAc b\u1EA1n l\xEAn \u0111\u01B0\u1EDDng b\xECnh an!"
+  apiKey: 
+  stageIndex: 0
+  typeSpeed: 0.03
   interactRange: 3
 --- !u!1 &940667418
 GameObject:
@@ -29195,14 +29194,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a86968ae5b2fba34e86e2558a52cc6c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  dialogueLines:
-  - 'Hello, traveler!,
-
-    Nice weather today, isn''t it?,
-
-    Wishing you a safe
-    journey!'
   interactRange: 4
+  narrator: {fileID: 0}
+  stageIndex: 0
+  npcDisplayName: Narrator
   playerInRange: 0
 --- !u!1 &1789108524
 GameObject:
